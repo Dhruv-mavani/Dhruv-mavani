@@ -44,7 +44,7 @@
 
 ### 🛠️ Latest Project
 <!-- LATEST_REPO_START -->
-- **[wackostudios](https://wackostudios.in)**: No description provided.
+- **[olympiacelebration](https://olympiacelebration.vercel.app)**: No description provided.
 <!-- LATEST_REPO_END -->
 
 ---
