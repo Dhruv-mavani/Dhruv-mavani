@@ -44,7 +44,7 @@
 
 ### 🛠️ Latest Project
 <!-- LATEST_REPO_START -->
-- **[olympiacelebration](https://olympiacelebration.vercel.app)**: No description provided.
+- **[thestudiocinema](https://thestudiocinema.vercel.app)**: No description provided.
 <!-- LATEST_REPO_END -->
 
 ---
